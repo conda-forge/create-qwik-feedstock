@@ -1,5 +1,5 @@
 context:
-  version: "1.20.4"
+  version: "1.20.5"
 
 package:
   name: create-qwik
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/create-qwik/-/create-qwik-${{ version }}.tgz
-  sha256: 5a5e956bc9fba76d6e613f0fed4825faae44c37bff0bc62e7e62043f97d1566d
+  sha256: de7ef9a7305a57a505ebf7dbb5532e9a303bba2ae39f175a8e1ffc199ed9accd
 
 build:
   number: 0
